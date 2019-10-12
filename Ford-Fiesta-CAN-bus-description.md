@@ -6,4 +6,5 @@
 
 |ArbID|Byte 0|Byte 1|Byte 2|Byte 3|Byte 4|Byte 5|Byte 6|Byte 7|
 |---|---|---|---|---|---|---|---|---|
-|1|0|0|0|0|0|0|0|0|
+|0x2A0|Needles' backlight|Needles' backlight|||||||
+|0x2A1|||||Numbers' backlight|Numbers' backlight|LCD's backlight|LCD's backlight|
