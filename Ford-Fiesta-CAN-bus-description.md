@@ -1,7 +1,7 @@
 ## HS CAN bus (500 kbps)
 |ID|Byte 0|Byte 1|Byte 2|Byte 3|Byte 4|Byte 5|Byte 6|Byte 7|
 |---|---|---|---|---|---|---|---|---|
-|0x201<td colspan="2">RPM as a 16 bit integer</td>|||Speed * 2.53|Speed * 0.01019|||
+|0x201<td colspan="2">RPM as a 16 bit integer</td>|||Speed (km/h) / 2.53|Speed (km/h) / 0.01019
 |0x420|Coolant temperature - 40°C||||Engine light|Oil light|||
 
 ## MS CAN bus (125 kbps)
