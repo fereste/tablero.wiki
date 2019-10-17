@@ -1,3 +1,5 @@
-Welcome to the tablero wiki!
+Welcome to _Tablero_ wiki!
 
-Ford Fiesta CAN bus documentation [[here|Ford-Fiesta-CAN-bus-description]].
+Here you will find information related to the CAN bus messages used in a Ford Fiesta MK7.5 to control its instrument cluster.
+
+[[Ford Fiesta CAN bus description|Ford-Fiesta-CAN-bus-description]]
